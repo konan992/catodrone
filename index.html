@@ -1,43 +1,157 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="CartoDrone : cartographie par drone d'une parcelle, fosse pédologique, analyses du sol et outil de recommandation de cultures.">
-  <title>Accueil — CartoDrone</title>
-  <link rel="stylesheet" href="css/style.css">
-  <script src="js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartoDrone - Accueil</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <a href="index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="index.html" aria-current="page">Accueil</a></li>
-        <li><a href="pages/cartographie.html">Cartographie</a></li>
-        <li><a href="pages/fosse.html">Fosse pédologique</a></li>
-        <li><a href="pages/analyses.html">Analyses du sol</a></li>
-        <li><a href="pages/recommandation.html">Recommandation</a></li>
-        <li><a href="pages/a-propos.html">À propos</a></li>
-        <li><a href="pages/contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>CartoDrone</h1>
+   
+    <header class="banane">
+        <a href="index.html" class="mangue">
+            <img src="images/logov.png" alt="Logo CartoDrone">
+            <span>CARTODRONE</span>
+        </a>
 
-    <!-- TODO :
-      Présentez le projet et son intérêt : à quoi sert ce site, pour qui
-      (futurs élèves du cours de pédologie, agriculteurs), ce qu'on y apprend.
-      Donnez un accès direct aux trois catégories (cartographie, fosse,
-      analyses du sol) et à l'outil de recommandation.
-    -->
-  </main>
+        <button class="ananas" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="orange">
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+        </button>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav class="citron" id="orange">
+            <a href="index.html" class="fraise">ACCUEIL</a>
+            <a href="pages/cartographie.html">CARTOGRAPHIE</a>
+            <a href="pages/fosse.html">FOSSE</a>
+            <a href="pages/analyses.html">ANALYSE</a>
+            <a href="pages/recommandation.html">RECOMMANDATION</a>
+            <a href="apropos.html">A_propos</a>
+        </nav>
+    </header>
+
+   
+    <section class="cerise" style="background-image: url('images/drone.jpg');">
+        <div class="kiwi">
+            <div class="figue">
+                <h1 class="pomme">
+                    CART<img src="images/logov.png" alt="O" class="poire"><span class="peche">DRONE</span>
+                </h1>
+                <p class="melon">
+                    Avec Cartodrone, la cartographie aérienne et l'analyse du sol deviennent rapides et précises pour tous vos projets.
+                </p>
+                <a href="pages/cartographie.html" class="pasteque">SUIVANT</a>
+            </div>
+        </div>
+    </section>
+
+    
+    <section class="goyave">
+        <div class="grenade">
+            <h2>APPRENDRE D'AVANTAGE</h2>
+            <p>Des solutions innovantes pour moderniser votre agriculture</p>
+        </div>
+
+        <div class="litchi">
+            <!-- Carte 1 -->
+            <article class="mure">
+                <div class="framboise">
+                    <img src="images/drone.jpg" alt="Cartographie">
+                </div>
+                <div class="myrtille">
+                    <h3>CARTOGRAPHIE</h3>
+                    <a href="../pages/cartographie.html" class="cassis">Découvrez plus</a>
+                </div>
+            </article>
+
+           
+            <article class="mure">
+                <div class="framboise">
+                    <img src="images/fosse-3.png" alt="Fosse pédologique">
+                </div>
+                <div class="myrtille">
+                    <h3>FOSSE</h3>
+                    <a href="../pages/fosse.html" class="cassis">Découvrez plus</a>
+                </div>
+            </article>
+
+           
+            <article class="mure">
+                <div class="framboise">
+                    <img src="images/analyse-1.jpeg" alt="Analyse de sol">
+                </div>
+                <div class="myrtille">
+                    <h3>ANALYSE DE SOL</h3>
+                    <a href="../pages/analyses.html" class="cassis">Découvrez plus</a>
+                </div>
+            </article>
+
+           
+            <article class="mure">
+                <div class="framboise">
+                    <img src="images/recommandation-1.jpeg" alt="Recommandation">
+                </div>
+                <div class="myrtille">
+                    <h3>RECOMMANDATION</h3>
+                    <a href="../pages/recommandation.html" class="cassis">Découvrez plus</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+   
+    <section class="coco">
+        <div class="avocat">
+            <h2>MAITRISEZ CHAQUE<br>PARCELLE DE VOTRE<br>TERRAIN</h2>
+        </div>
+        <div class="prune">
+            <img src="images/agriculteurs.jpg" alt="Agriculteurs sur le terrain">
+        </div>
+    </section>
+
+   
+    <footer class="abricot">
+        <div class="nectarine">
+            <div class="datte raisin">
+                <div class="mangue">
+                    <img src="images/logov.png" alt="Logo CartoDrone">
+                    <span>CARTODRONE</span>
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>PARTENAIRES</h4>
+                <img src="images/partenaires.png" alt="Logos partenaires DFS" class="corossol">
+            </div>
+
+            <div class="datte">
+                <h4>CONTACT</h4>
+                <p>Email : konancedricassie91@gmail.com</p>
+                <p>Contact : 0799000106</p>
+                <div class="maracudja">
+
+                
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="pages/cartographie.html">Cartographie</a></li>
+                    <li><a href="pages/fosse.html">Fosse</a></li>
+                    <li><a href="pages/analyses.html">Analyse</a></li>
+                    <li><a href="pages/recommandation.html">Recommandation</a></li>
+                    <li><a href="pages/a-propos.html">A propos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="carambole">
+            <p>CartoDrone - Brief 3 - Décembre 2026 &nbsp; AKC B.</p>
+        </div>
+    </footer>
 </body>
 </html>
