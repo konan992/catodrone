@@ -1,43 +1,127 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Réaliser une fosse pédologique et lire les horizons du sol : méthode, observations et photos de terrain.">
-  <title>Fosse pédologique — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartoDrone - Fosse pédologique</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html" aria-current="page">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>La fosse pédologique</h1>
+    <!-- HEADER / NAVIGATION -->
+    <header class="banane">
+        <a href="../index.html" class="mangue">
+            <img src="../images/logov.png" alt="Logo CartoDrone">
+            <span>CARTODRONE</span>
+        </a>
 
-    <!-- TODO :
-      Expliquez comment réaliser une fosse pédologique et décrivez les horizons
-      observés (profondeur, couleur, texture, structure, racines), avec vos photos,
-      votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-fosse.md.
-    -->
-  </main>
+        <button class="ananas" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="orange">
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+        </button>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav class="citron" id="orange">
+            <a href="../index.html">ACCUEIL</a>
+            <a href="cartographie.html">CARTOGRAPHIE</a>
+            <a href="fosse.html" class="fraise">FOSSE</a>
+            <a href="analyses.html">ANALYSE</a>
+            <a href="recommandation.html">RECOMMANDATION</a>
+            <a href="a-propos.html">A_propos</a>
+        </nav>
+    </header>
+
+    <main class="cajou">
+       
+        <section class="arachine">
+            <h1 class="olive">Comment fais une fosse</h1>
+
+            <div class="figuier">
+                <article class="dattier">
+                 <a href="../videos/fosse-4.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                    <img src="../images/fosse-1.jpeg" alt="Creusement de la fosse pédologique sur le terrain">
+                </article>
+
+                <article class="dattier">
+                 <a href="../videos/fosses-5.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                    <img src="../images/fosse-2.jpeg" alt="Extraction de la terre avec une pelle dans la fosse">
+                </article>
+
+                <article class="dattier">
+                <a href="../videos/fosse-3.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                    <img src="../images/fosse-3.png" alt="Mesure de la profondeur de la fosse avec un mètre ruban">
+                </article>
+            </div>
+        </section>
+
+        <!-- SECTION : OUTILS UTILISÉS -->
+        <section class="arachine">
+            <h2 class="olive">Outils utilisé</h2>
+
+            <div class="palmier">
+                <div class="bananier">
+                    <img src="../images/outil-metre.jpg" alt="Mètre ruban">
+                </div>
+
+                <div class="bananier">
+                    <img src="../images/pioche.png" alt="Pioche">
+                </div>
+
+                <div class="bananier">
+                    <img src="../images/pelle.jpg" alt="Pelle">
+                </div>
+
+                <div class="bananier">
+                    <img src="../images/brouette.jpg" alt="Brouette">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="abricot">
+        <div class="nectarine">
+            <div class="datte raisin">
+                <div class="mangue">
+                    <img src="../images/logov.png" alt="Logo CartoDrone">
+                    <span>CARTODRONE</span>
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>PARTENAIRES</h4>
+                <img src="../images/dfs.png" alt="Logos partenaires DFS" class="corossol">
+                <img src="../images/partenaires.png" alt="Réseaux sociaux
+            </div>
+
+            <div class="datte">
+                <h4>CONTACT</h4>
+                <p>Email : konancedricassie91@gmail.com</p>
+                <p>Contact : 0799000106</p>
+                <div class="maracudja">
+                   
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="cartographie.html">Cartographie</a></li>
+                    <li><a href="fosse.html">Fosse</a></li>
+                    <li><a href="analyses.html">Analyse</a></li>
+                    <li><a href="recommandation.html">Recommandation</a></li>
+                    <li><a href="a-propos.html">A propos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="carambole">
+            <p>CartoDrone - Brief 3 - Décembre 2026 &nbsp; AKC B.</p>
+        </div>
+    </footer>
+
+    
 </body>
 </html>

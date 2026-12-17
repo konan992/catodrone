@@ -3,40 +3,168 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Le projet CartoDrone : contexte, auteur, partenaires, sources et crédits.">
+  <meta name="description" content="Projet CartoDrone : cartographie aérienne par drone, fosse pédologique et analyses de sol à Yamoussoukro (DFS / Brief 3).">
   <title>À propos — CartoDrone</title>
   <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <script src="../js/app.js" defer></script>
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html" aria-current="page">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
+  <header class="banane">
+    <a href="../index.html" class="mangue">
+      <img src="../images/logov.png" alt="Logo CartoDrone">
+      <span>CARTODRONE</span>
+    </a>
+
+    <button class="ananas" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="orange">
+      <span class="papaye"></span>
+      <span class="papaye"></span>
+      <span class="papaye"></span>
+    </button>
+
+    <nav class="citron" id="orange" aria-label="Menu principal">
+      <a href="../index.html">ACCUEIL</a>
+      <a href="cartographie.html">CARTOGRAPHIE</a>
+      <a href="fosse.html">FOSSE</a>
+      <a href="analyses.html">ANALYSES</a>
+      <a href="recommandation.html">RECOMMANDATION</a>
+      <a href="a-propos.html" class="fraise" aria-current="page">À PROPOS</a>
     </nav>
   </header>
 
-  <main>
-    <h1>À propos</h1>
+  <main class="endive">
+    <section class="manguier">
+      <h1>À PROPOS</h1>
+      <p><strong>Projet :</strong> CartoDrone (Brief 3) &nbsp;|&nbsp; <strong>Zone d'étude :</strong> Yamoussoukro (DFS #04A4) &nbsp;|&nbsp; <strong>Auteur :</strong> Assié Konan Cédric Bertrant (AKC B.)</p>
+      <p>CartoDrone est une application web dédiée à la cartographie aérienne par drone, à la réalisation de fosses pédologiques et à l'interprétation des analyses physico-chimiques du sol pour faciliter la prise de décision agronomique.</p>
+    </section>
 
-    <!-- TODO :
-      Présentez-vous, le contexte du projet (formation, cours de pédologie),
-      les partenaires du terrain, les sources de vos données et les crédits
-      des images et des vidéos.
-    -->
+    <section class="manguier">
+      <h2>Auteur &amp; contexte de formation</h2>
+      <div class="litchi">
+        <article class="mure">
+          <div class="myrtille">
+            <h3>Auteur</h3>
+            <img src="../images/moi.jpeg">
+            <p>Réalisé par <strong>Assié Konan Cédric Bertrant (AKC B.)</strong>, chef d'entreprise (A2SCA Industry), agripreneur et formateur en développement personnel et entrepreneuriat.</p>
+          </div>
+        </article>
+
+        <article class="mure">
+          <div class="myrtille">
+            <h3>Formation &amp; Pédologie</h3>
+            <img src="../images/Mr.jpeg">
+            <p>Développé dans le cadre du parcours Polytech à <strong>Digital Farming School (DFS)</strong> (Brief 3 — Décembre 2026), autour des techniques de terrain, de la fosse pédologique et de l'analyse des sols.</p>
+          </div>
+        </article>
+
+        <article class="mure">
+          <div class="myrtille">
+           
+            <h3>Objectif terrain</h3>
+             <img src="../images/digital.jpeg">
+            <p>Relier l'observation aérienne (drone et GPS) à l'étude du profil cultural (fosse pédologique et paramètres physico-chimiques) sur la parcelle de Yamoussoukro.</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="manguier">
+      <h2>Partenaires &amp; sources des données</h2>
+      <div class="litchi">
+        <article class="mure">
+          <div class="myrtille">
+            <h3>Partenaires</h3>
+            <p>Projet mené en lien avec l'écosystème <strong>Digital Farming School (DFS)</strong> sur la parcelle de référence <strong>Yamoussoukro (DFS #04A4)</strong>.</p>
+          </div>
+        </article>
+
+        <article class="mure">
+          <div class="myrtille">
+            <h3>Cartographie &amp; Vol</h3>
+            <p>Données de vol illustrées sur la parcelle DFS #04A4 (surface : 152,4 ha, résolution : 2,1 cm/px, couverture : 100%) et relevés de positionnement GPS (application Waypoint).</p>
+          </div>
+        </article>
+
+        <article class="mure">
+          <div class="myrtille">
+            <h3>Analyses pédologiques</h3>
+            <p>Profil observé jusqu'à 1,20 m (texture argilo-sableuse) et analyses 0–30 cm selon les méthodes usuelles : pH eau (1:2,5), Walkley-Black (MO), Kjeldahl (N), Olsen (P) et spectrométrie de flamme (K).</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="manguier">
+      <h2>Crédits images &amp; vidéos</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Élément</th>
+            <th>Source / Référence</th>
+            <th>Utilisation</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Photos &amp; visuels terrain</td>
+            <td>Visuels du projet CartoDrone (<code>images/</code>)</td>
+            <td>Accueil, cartographie, fosse pédologique et analyses</td>
+          </tr>
+          <tr>
+            <td>Vidéo — Drone</td>
+            <td><a href="https://youtu.be/RoNDNoyn5oo?si=MGFVNs4eyL90T0tC" target="_blank" rel="noopener noreferrer">YouTube — Prise de vue aérienne &amp; capteurs drone</a></td>
+            <td>Ressource complémentaire sur l'outil drone</td>
+          </tr>
+          <tr>
+            <td>Vidéo — Garmin GPS</td>
+            <td><a href="https://youtu.be/Y7UtoXvYRqM?si=u5vxrUNXHJqNeMql" target="_blank" rel="noopener noreferrer">YouTube — Relevé de position &amp; Waypoint</a></td>
+            <td>Ressource complémentaire sur l'outil Garmin GPS</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
   </main>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
+  <footer class="abricot">
+    <div class="nectarine">
+      <div class="datte raisin">
+        <div class="mangue">
+          <img src="../images/logov.png" alt="Logo CartoDrone">
+          <span>CARTODRONE</span>
+        </div>
+      </div>
+
+      <div class="datte">
+        <h4>PARTENAIRES</h4>
+        <img src="../images/partenaires.png" alt="Logos partenaires DFS" class="corossol">
+      </div>
+
+      <div class="datte">
+        <h4>CONTACT</h4>
+        <p>Email : cartodrone@gmail.com</p>
+        <p>Contact : 0799000106</p>
+        <div class="maracudja">
+          <span>Cartodrone</span>
+          <img src="../images/reseaux.png" alt="Réseaux sociaux">
+        </div>
+      </div>
+
+      <div class="datte">
+        <h4>QUICK LINKS</h4>
+        <ul>
+          <li><a href="../index.html">Accueil</a></li>
+          <li><a href="cartographie.html">Cartographie</a></li>
+          <li><a href="fosse.html">Fosse</a></li>
+          <li><a href="analyses.html">Analyses</a></li>
+          <li><a href="recommandation.html">Recommandation</a></li>
+          <li><a href="a-propos.html">À propos</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="carambole">
+      <p>CartoDrone · Brief 3 · Décembre 2026 · Assié Konan Cédric Bertrant (AKC B.)</p>
+    </div>
   </footer>
 </body>
 </html>

@@ -1,43 +1,170 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Résultats et interprétation des analyses physico-chimiques du sol de la parcelle : pH, azote, phosphore, potassium, matière organique.">
-  <title>Analyses du sol — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartoDrone - Analyses du sol</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html" aria-current="page">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>Analyses du sol</h1>
+    <header class="banane">
+        <a href="../index.html" class="mangue">
+            <img src="../images/logov.png" alt="Logo CartoDrone">
+            <span>CARTODRONE</span>
+        </a>
 
-    <!-- TODO :
-      Présentez les analyses physico-chimiques de vos échantillons (pH, azote,
-      phosphore, potassium, matière organique…) : méthode, résultats, interprétation.
-      Ajoutez au moins un lien vers une ressource web fiable.
-      Ces résultats sont aussi ceux de analyseSol dans js/donnees.js.
-    -->
-  </main>
+        <button class="ananas" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="orange">
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+        </button>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav class="citron" id="orange">
+            <a href="../index.html">ACCUEIL</a>
+            <a href="cartographie.html">CARTOGRAPHIE</a>
+            <a href="fosse.html">FOSSE</a>
+            <a href="analyses.html" class="fraise">ANALYSES</a>
+            <a href="recommandation.html">RECOMMANDATION</a>
+            <a href="a-propos.html">À PROPOS</a>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Résumé rapide du profil -->
+        <section class="manguier">
+            <h1>ANALYSES DU SOL</h1>
+            <p><strong>Texture :</strong> Argilo-sableux &nbsp;|&nbsp; <strong>Analyse :</strong> Physico-chimique &nbsp;|&nbsp; <strong>Profondeur :</strong> 1,20 m</p>
+            <img src="../images/cartographie.jpg" alt="Fosse pédologique" class="oranger">
+        </section>
+
+        <!-- Étapes de détermination de la texture -->
+        <section class="manguier">
+            <h2>Méthode de détermination de la texture</h2>
+            <div class="litchi">
+                <article class="mure">
+                    <div class="myrtille">
+                        <h3>1. Préparation</h3>
+                        <p>Séchage à l'air libre, broyage léger et tamisage à 2 mm.</p>
+                        <a href="../videos/fosse-4.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                        <img src="../images/fosse.jpeg">
+                    </div>
+                </article>
+
+                <article class="mure">
+                    <div class="myrtille">
+                        <h3>2. Test &amp; Sédimentation</h3>
+                        <p>Test tactile et décantation des sables, limons et argiles.</p>
+                        <a href="../videos/fosse-5.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                        <img src="../images/fosse.jpeg">
+                    </div>
+                </article>
+
+                <article class="mure">
+                    <div class="myrtille">
+                        <h3>3. Triangle des textures</h3>
+                        <p>Lecture des pourcentages confirmant un sol argilo-sableux.</p>
+                        <a href="../videos/fosses-5.mp4" target="_blank"><strong>EN SAVOIR PLUS EN VIDEO</strong></a>
+                        <img src="../images/fosse.jpeg">
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- Résultats physico-chimiques -->
+        <section class="manguier">
+            <h2>Résultats physico-chimiques (0–30 cm)</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Paramètre</th>
+                        <th>Méthode</th>
+                        <th>Résultat</th>
+                        <th>Référence</th>
+                        <th>Interprétation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>pH (eau)</td>
+                        <td>Électrométrie (1:2,5)</td>
+                        <td>6,2</td>
+                        <td>6,0 – 7,0</td>
+                        <td>Légèrement acide, bon pour l'assimilation.</td>
+                    </tr>
+                    <tr>
+                        <td>Matière organique (MO)</td>
+                        <td>Walkley-Black</td>
+                        <td>2,4 %</td>
+                        <td>2,0 – 3,5 %</td>
+                        <td>Teneur moyenne ; compost conseillé.</td>
+                    </tr>
+                    <tr>
+                        <td>Azote total (N)</td>
+                        <td>Kjeldahl</td>
+                        <td>0,14 %</td>
+                        <td>0,15 – 0,25 %</td>
+                        <td>Légèrement bas ; fractionnement azoté utile.</td>
+                    </tr>
+                    <tr>
+                        <td>Phosphore (P)</td>
+                        <td>Olsen</td>
+                        <td>18 ppm</td>
+                        <td>15 – 30 ppm</td>
+                        <td>Niveau satisfaisant pour les racines.</td>
+                    </tr>
+                    <tr>
+                        <td>Potassium (K)</td>
+                        <td>Spectrométrie de flamme</td>
+                        <td>0,32 cmol/kg</td>
+                        <td>0,25 – 0,50 cmol/kg</td>
+                        <td>Correct pour la résistance hydrique.</td>
+                    </tr>
+                </tbody>
+                <p>Source : <a href="https://www.fao.org/land-water/resources/tools/databases/fr">FAO</a></p>
+            </table>
+        </section>
+    </main>
+
+    <footer class="abricot">
+        <div class="nectarine">
+            <div class="datte raisin">
+                <div class="mangue">
+                    <img src="../images/logov.png" alt="Logo CartoDrone">
+                    <span>CARTODRONE</span>
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>PARTENAIRES</h4>
+                <img src="../images/partenaires.png" alt="Partenaires CartoDrone" class="corossol">
+            </div>
+
+            <div class="datte">
+                <h4>CONTACT</h4>
+                <p>Email : konancedricassie91@gmail.com</p>
+                <p>Contact : 0799000106</p>
+                <span>Konan Cedric</span>
+                    
+            </div>
+
+            <div class="datte">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="cartographie.html">Cartographie</a></li>
+                    <li><a href="fosse.html">Fosse</a></li>
+                    <li><a href="analyses.html">Analyses</a></li>
+                    <li><a href="recommandation.html">Recommandation</a></li>
+                    <li><a href="a-propos.html">À propos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="carambole">
+            <p>CartoDrone - Brief 3 - Décembre 2026 &nbsp; AKC B.</p>
+        </div>
+    </footer>
 </body>
 </html>

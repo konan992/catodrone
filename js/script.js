@@ -1,27 +1,101 @@
-// =========================================================
-// CartoDrone — script.js (À ÉCRIRE)
-// Un seul script pour toutes les pages : il est chargé partout.
-// Chaque partie commence donc par vérifier que ses éléments existent :
-// sur les pages où ils sont absents, querySelector renvoie null,
-// et null.addEventListener(…) casse tout le reste du script.
-//
-// Règles du jeu (comme au sprint 1) :
-// - const par défaut, let si la valeur change, jamais var ; === plutôt que == ;
-// - addEventListener, jamais onclick="…" dans le HTML ;
-// - classes plutôt que style : le JS décide QUAND, le CSS décide COMMENT ;
-// - textContent plutôt qu'innerHTML pour afficher des données ;
-// - noms en français et en camelCase (boutonMenu, afficherResultat) ;
-// - des fonctions courtes, commentées : expliquez le POURQUOI ;
-// - console propre avant le rendu : 0 erreur, 0 console.log oublié.
-//
-// Sur pages/recommandation.html, js/donnees.js est chargé AVANT ce fichier :
-// les constantes analyseSol et besoinsCultures y sont donc utilisables.
-// =========================================================
+document.addEventListener('DOMContentLoaded', () => {
+    // Menu burger
+    const menuToggle = document.querySelector('.ananas');
+    const navLinks = document.getElementById('orange');
 
-// ===== MENU =====
+    if (menuToggle && navLinks) {
+        menuToggle.addEventListener('click', () => {
+            const isOpen = navLinks.classList.toggle('pommier');
+            menuToggle.classList.toggle('poirier', isOpen);
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+        });
 
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('pommier');
+                menuToggle.classList.remove('poirier');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            });
+        });
 
-// ===== OUTIL DE RECOMMANDATION (pages/recommandation.html) =====
+        document.addEventListener('click', (event) => {
+            if (!event.target.closest('.banane')) {
+                navLinks.classList.remove('pommier');
+                menuToggle.classList.remove('poirier');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
 
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 900) {
+                navLinks.classList.remove('pommier');
+                menuToggle.classList.remove('poirier');
+                menuToggle.setAttribute('aria-expanded', 'false');
+            }
+        });
+    }
 
-// ===== FORMULAIRE DE CONTACT (pages/contact.html) =====
+    // Changement de prise (Prise 1 / Prise 2)
+    const buttons = document.querySelectorAll('.mandarine');
+    const viewer = document.getElementById('ramboutan');
+
+    buttons.forEach(btn => {
+        btn.addEventListener('click', () => {
+            buttons.forEach(b => b.classList.remove('fraise'));
+            btn.classList.add('fraise');
+            if (viewer) {
+                viewer.style.backgroundImage = `url('${btn.dataset.img}')`;
+            }
+            const valSurface = document.getElementById('durian');
+            const valRes = document.getElementById('salak');
+            const valCouv = document.getElementById('mangoustan');
+            if (valSurface) valSurface.textContent = btn.dataset.surface;
+            if (valRes) valRes.textContent = btn.dataset.res;
+            if (valCouv) valCouv.textContent = btn.dataset.couv;
+        });
+    });
+
+    // Navigation rapide des sous-onglets
+    document.querySelectorAll('.baobab').forEach(tab => {
+        tab.addEventListener('click', () => {
+            document.querySelectorAll('.baobab').forEach(t => t.classList.remove('fraise'));
+            tab.classList.add('fraise');
+            const targetEl = document.querySelector(tab.dataset.target);
+            if (targetEl) {
+                targetEl.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        });
+    });
+
+    // Contrôles de zoom visuels sur la visionneuse
+    let zoomLevel = 100;
+    const zoomInBtn = document.getElementById('citronvert');
+    const zoomOutBtn = document.getElementById('bergamote');
+    const zoomResetBtn = document.getElementById('yuzu');
+
+    function applyZoom() {
+        if (!viewer) return;
+        viewer.style.backgroundSize = zoomLevel === 100 ? 'cover' : `${zoomLevel}% auto`;
+    }
+
+    if (zoomInBtn) {
+        zoomInBtn.addEventListener('click', () => {
+            zoomLevel = Math.min(180, zoomLevel + 20);
+            applyZoom();
+        });
+    }
+
+    if (zoomOutBtn) {
+        zoomOutBtn.addEventListener('click', () => {
+            zoomLevel = Math.max(100, zoomLevel - 20);
+            applyZoom();
+        });
+    }
+
+    if (zoomResetBtn) {
+        zoomResetBtn.addEventListener('click', () => {
+            zoomLevel = 100;
+            applyZoom();
+        });
+    }
+});

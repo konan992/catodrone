@@ -1,43 +1,160 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <!-- TODO : adaptez cette description (150 caractères environ) à votre contenu -->
-  <meta name="description" content="Cartographier une parcelle agricole avec un drone et un GPS : planification de la mission, collecte et traitement des données.">
-  <title>Cartographie — CartoDrone</title>
-  <link rel="stylesheet" href="../css/style.css">
-  <script src="../js/script.js" defer></script>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CartoDrone - Cartographie</title>
+    <link rel="stylesheet" href="../css/style.css">
+    <script src="../js/script.js" defer></script>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&family=Montserrat:wght@300;400;600;700&display=swap" rel="stylesheet">
 </head>
 <body>
-  <header>
-    <a href="../index.html">CartoDrone</a>
-    <nav aria-label="Menu principal">
-      <ul>
-        <li><a href="../index.html">Accueil</a></li>
-        <li><a href="cartographie.html" aria-current="page">Cartographie</a></li>
-        <li><a href="fosse.html">Fosse pédologique</a></li>
-        <li><a href="analyses.html">Analyses du sol</a></li>
-        <li><a href="recommandation.html">Recommandation</a></li>
-        <li><a href="a-propos.html">À propos</a></li>
-        <li><a href="contact.html">Contact</a></li>
-      </ul>
-    </nav>
-  </header>
 
-  <main>
-    <h1>Cartographie de la parcelle par drone</h1>
+    <!-- HEADER / NAVIGATION -->
+    <header class="banane">
+        <a href="../index.html" class="mangue">
+            <img src="../images/logov.png" alt="Logo CartoDrone">
+            <span>CARTODRONE</span>
+        </a>
 
-    <!-- TODO :
-      Expliquez comment la parcelle a été cartographiée avec un drone et un GPS :
-      planification de la mission, collecte, traitement, carte obtenue et surface.
-      Ajoutez votre capsule vidéo et au moins un lien vers une ressource web fiable.
-      Le détail complet va dans docs/rapport-cartographie.md.
-    -->
-  </main>
+        <button class="ananas" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="orange">
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+            <span class="papaye"></span>
+        </button>
 
-  <footer>
-    <p>CartoDrone · Brief 3 · Décembre 2026 · <!-- TODO : votre prénom et votre nom --></p>
-  </footer>
+        <nav class="citron" id="orange">
+            <a href="../index.html">ACCUEIL</a>
+            <a href="cartographie.html" class="fraise">CARTOGRAPHIE</a>
+            <a href="fosse.html">FOSSE</a>
+            <a href="analyses.html">ANALYSE</a>
+            <a href="recommandation.html">RECOMMANDATION</a>
+            <a href="a-propos.html">A_propos</a>
+        </nav>
+    </header>
+
+    <!-- SOUS-ONGLETS CARTOGRAPHIE -->
+    <div class="kaki" id="tamarin">
+        <button type="button" class="baobab fraise" data-target="#ramboutan">Image Satellitaire</button>
+        <button type="button" class="baobab" data-target="#groseille">Outils Utilisés</button>
+    </div>
+
+    <!-- VISIONNEUSE DRONE -->
+    <main class="sapote" id="ramboutan" style="background-image: url('../images/drone.jpg');">
+
+        <!-- Panneau de contrôle en haut à gauche -->
+        <div class="longane">
+            <div class="kumquat">Parcelle: Yamoussoukro (DFS #04A4)</div>
+            <div class="clementine">
+                <button type="button" class="mandarine fraise" data-img="../images/vu1.jpeg" data-surface="152.4 ha" data-res="2.1 cm/px" data-couv="100%">
+                    Première Prise
+                </button>
+                <button type="button" class="mandarine" data-img="../images/vu2.jpeg" data-surface="152.4 ha" data-res="2.1 cm/px" data-couv="100%">
+                    Deuxième Prise
+                </button>
+            </div>
+        </div>
+
+        <!-- Contrôles de zoom à droite -->
+        <div class="pamplemousse">
+            <button type="button" id="citronvert" title="Zoom avant">+</button>
+            <button type="button" id="bergamote" title="Zoom arrière">−</button>
+            <button type="button" id="yuzu" title="Réinitialiser la vue">❐</button>
+        </div>
+
+        <!-- Panneau Données du vol en bas -->
+        <div class="feijoa">
+            <div class="cherimole">
+                <span class="sapotille">DONNÉES DU VOL</span>
+                <span class="quenette">Surface</span>
+                <strong class="pitaya" id="durian">152.4 ha</strong>
+            </div>
+            <div class="anone"></div>
+            <div class="cherimole">
+                <span class="quenette">Résolution</span>
+                <strong class="pitaya" id="salak">2.1 cm/px</strong>
+            </div>
+            <div class="anone"></div>
+            <div class="cherimole">
+                <span class="quenette">Couverture</span>
+                <strong class="pitaya" id="mangoustan">100%</strong>
+            </div>
+        </div>
+    </main>
+
+    <!-- OUTILS UTILISÉS (DESKTOP - 6) -->
+    <section id="groseille" class="airelle">
+        <div class="canneberge">
+            <div class="aveline chataigne">
+                <a href="#tamarin" class="noisette">Image Satellitaire</a>
+                <a href="#groseille" class="noisette fraise">Outils Utilisés</a>
+            </div>
+        </div>
+
+        <div class="aveline amande">
+            <!-- Outil 1 : Drone -->
+            <div class="noix">
+                <div class="pistache">
+                    <img src="../images/drone-1.png" alt="Drone">
+                </div>
+                <div class="pecan">
+                    <p>Le drone permet de prendre des prises de vue aérienne et si c'est un drone avec un capteur il va capter selon le capteur intégré.<br><a href="https://youtu.be/RoNDNoyn5oo?si=MGFVNs4eyL90T0tC" target="_blank" rel="noopener noreferrer"> En savoir plus</a></p>
+                    <div class="macadamia"></div>
+                </div>
+            </div>
+
+            <!-- Outil 2 : Garmin GPS -->
+            <div class="noix">
+                <div class="pistache">
+                    <img src="../images/garmin.png" alt="Garmin GPS">
+                </div>
+                <div class="pecan">
+                    <p>Le Garmin GPS permet de prendre la position grâce à une application appelée waypoint.<br><a href="https://youtu.be/Y7UtoXvYRqM?si=u5vxrUNXHJqNeMql" target="_blank" rel="noopener noreferrer"> En savoir plus</a></p>
+                    <div class="macadamia"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="abricot">
+        <div class="nectarine">
+            <div class="datte raisin">
+                <div class="mangue">
+                    <img src="../images/logov.png" alt="Logo CartoDrone">
+                    <span>CARTODRONE</span>
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>PARTENAIRES</h4>
+                <img src="../images/partenaires.png" alt="Logos partenaires DFS" class="corossol">
+            </div>
+
+            <div class="datte">
+                <h4>CONTACT</h4>
+                <p>Email : konancedricassie91@gmail.com</p>
+                <p>Contact : 0799000106</p>
+                <div class="maracudja">
+                    
+                </div>
+            </div>
+
+            <div class="datte">
+                <h4>QUICK LINKS</h4>
+                <ul>
+                    <li><a href="../index.html">Accueil</a></li>
+                    <li><a href="cartographie.html">Cartographie</a></li>
+                    <li><a href="fosse.html">Fosse</a></li>
+                    <li><a href="analyses.html">Analyse</a></li>
+                    <li><a href="recommandation.html">Recommandation</a></li>
+                    <li><a href="a-propos.html">A propos</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="carambole">
+            <p>CartoDrone - Brief 3 - Décembre 2026 &nbsp; AKC B.</p>
+        </div>
+    </footer>
 </body>
 </html>
